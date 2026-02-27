@@ -1,0 +1,286 @@
+﻿/* ================== CHI TIẾT SẢN PHẨM ================== */
+.product-details-view {
+    width: auto;
+    border: none;
+    margin-top: 30px;
+    font-family: Arial, sans-serif;
+    border-collapse: collapse;
+}
+
+    .product-details-view td {
+        padding: 0 !important;
+        border: none !important;
+    }
+
+.page-wrapper {
+    width: 100%;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.product-detail-container {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    align-items: flex-start;
+    padding: 20px;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    background: #fff;
+    border-radius: 0;
+    box-shadow: none;
+    box-sizing: border-box;
+}
+
+.product-image img {
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.product-info {
+    flex: 1;
+    font-size: 16px;
+}
+
+    .product-info h2 {
+        margin-top: 0;
+        font-size: 24px;
+        color: #333;
+        font-weight: bold;
+    }
+
+    .product-info p {
+        margin: 10px 0;
+    }
+
+/* ================== SỐ LƯỢNG & GIỎ HÀNG ================== */
+.shop-card__qty {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.shop-card__input {
+    width: 45px;
+    text-align: center;
+    font-size: 16px;
+    padding: 2px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.qty-btn {
+    padding: 4px 8px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #f8f8f8;
+    transition: background 0.2s;
+}
+
+    .qty-btn:hover {
+        background: #e2e2e2;
+    }
+
+.shop-card__add-button {
+    background: #28a745;
+    color: white !important;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    border: none;
+    transition: background 0.3s ease;
+}
+
+    .shop-card__add-button:hover {
+        background: #218838;
+    }
+
+/* ================== FORM ĐÁNH GIÁ ================== */
+.rating-container {
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+    .rating-container h3 {
+        font-size: 18px;
+        margin-bottom: 15px;
+        font-weight: 600;
+        color: #333;
+    }
+
+/* Stars hiển thị trung bình */
+.stars i.fa-star,
+.stars i.fa-star-half-alt {
+    color: #FFD700;
+    font-size: 20px;
+    margin-right: 2px;
+    margin-top: 5px;
+}
+
+.stars i.fa-regular.fa-star {
+    color: #ccc;
+    font-size: 20px;
+    margin-right: 2px;
+}
+
+/* Stars input (form) */
+.stars-input {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 5px;
+    margin-bottom: 12px;
+}
+
+    .stars-input input {
+        display: none;
+    }
+
+    .stars-input label {
+        font-size: 28px;
+        color: #ccc;
+        cursor: pointer;
+        transition: color 0.3s, transform 0.2s;
+    }
+
+        .stars-input input:checked ~ label,
+        .stars-input label:hover,
+        .stars-input label:hover ~ label {
+            color: #FFD700;
+            transform: scale(1.15);
+        }
+
+/* Textarea */
+.comment-box {
+    width: 100%;
+    min-height: 90px;
+    resize: vertical;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+    .comment-box:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 8px rgba(0,123,255,0.4);
+        outline: none;
+    }
+
+/* Nút gửi đánh giá */
+.btn-review {
+    display: inline-block;
+    margin-top: 12px;
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: #fff !important;
+    padding: 10px 18px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.3s;
+    text-decoration: none;
+    border: none;
+}
+
+    .btn-review:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+/* ================== DANH SÁCH ĐÁNH GIÁ ================== */
+.reviews-list {
+    margin-top: 25px;
+}
+
+    .reviews-list h3 {
+        font-size: 18px;
+        margin-bottom: 15px;
+        font-weight: 600;
+        color: #333;
+    }
+
+.review-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    animation: fadeInUp 0.4s ease;
+    transition: background 0.2s;
+}
+
+    .review-item:hover {
+        background: #fafafa;
+        border-radius: 8px;
+    }
+
+/* Avatar */
+.review-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #ddd url('https://cdn-icons-png.flaticon.com/512/847/847969.png') center/cover no-repeat;
+    flex-shrink: 0;
+}
+
+/* Nội dung */
+.review-content-wrapper {
+    flex: 1;
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.review-user {
+    font-weight: 600;
+    color: #333;
+    font-size: 15px;
+}
+
+.review-date {
+    font-size: 13px;
+    color: #888;
+}
+
+.review-stars {
+    color: #FFD700;
+    margin-bottom: 6px;
+    font-size: 16px;
+}
+
+.review-content {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #444;
+}
+
+/* Hiệu ứng xuất hiện review */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

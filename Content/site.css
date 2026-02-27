@@ -1,0 +1,84 @@
+﻿/* --- Định dạng chung cho icon --- */
+.nav-icon span.glyphicon,
+.navbar-form .btn-search span {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    line-height: 25px; /* căn giữa chữ/icon theo chiều dọc */
+    text-align: center;
+    font-size: 18px; /* size glyph bootstrap */
+    color: #f8f9fa; /* màu sáng */
+    background-color: #343a40; /* nền xám đậm cho đồng bộ */
+    border-radius: 4px; /* bo nhẹ */
+    transition: all 0.2s ease-in-out;
+}
+
+    /* icon khi hover */
+    .nav-icon span.glyphicon:hover,
+    .navbar-form .btn-search span:hover {
+        background-color: #495057; /* đổi nền hơi sáng */
+        color: #ffc107; /* đổi màu vàng nhấn */
+    }
+
+/* nút tìm kiếm bỏ padding/nền mặc định */
+.navbar-form .btn-search {
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin-left: 4px;
+}
+
+/* hộp search gọn gàng */
+.navbar-form .form-control {
+    height: 30px;
+    padding: 4px 6px;
+    border-radius: 4px;
+}
+
+/* nếu muốn đồng bộ nền navbar tối */
+.navbar-inverse {
+    background-color: #212529;
+    border-color: #212529;
+}
+
+/* label tên người dùng trên thanh nav */
+.navbar-text {
+    color: #f8f9fa;
+    margin-right: 8px;
+}
+/* đồng bộ icon */
+.nav-icon span.glyphicon {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    font-size: 18px; /* giữ tỉ lệ glyph */
+    line-height: 25px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* vùng tìm kiếm */
+.navbar-form {
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+    .navbar-form .form-control {
+        height: 30px;
+        padding: 4px 6px;
+    }
+
+    .navbar-form .btn-search {
+        padding: 0;
+        background: transparent;
+        border: none;
+    }
+
+        .navbar-form .btn-search span {
+            width: 25px;
+            height: 25px;
+            line-height: 25px;
+            text-align: center;
+            font-size: 18px;
+        }

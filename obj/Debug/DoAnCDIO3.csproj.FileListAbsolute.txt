@@ -1,0 +1,213 @@
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\DoAnCDIO3.dll.config
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\DoAnCDIO3.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\DoAnCDIO3.pdb
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csc.exe
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csc.exe.config
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csc.rsp
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csi.exe
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csi.exe.config
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csi.rsp
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.AppContext.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Console.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.Compression.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.Pipes.AccessControl.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.Pipes.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.AccessControl.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Claims.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Principal.Windows.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.ValueTuple.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Xml.XPath.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\vbc.exe
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\vbc.exe.config
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\vbc.rsp
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\VBCSCompiler.exe
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\Antlr3.Runtime.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\AspNet.ScriptManager.bootstrap.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\AspNet.ScriptManager.jQuery.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\Newtonsoft.Json.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\System.Web.Optimization.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\WebGrease.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\System.Web.Optimization.xml
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\Newtonsoft.Json.xml
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\Antlr3.Runtime.pdb
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.csprojAssemblyReference.cache
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.csproj.CoreCompileInputs.cache
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.csproj.CopyComplete
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.dll
+C:\Users\THANH\source\repos\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.pdb
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\DoAnCDIO3.dll.config
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\DoAnCDIO3.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\DoAnCDIO3.pdb
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csc.exe
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csc.exe.config
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csc.rsp
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csi.exe
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csi.exe.config
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csi.rsp
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.Managed.Core.targets
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.AppContext.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Collections.Immutable.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Console.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.Compression.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.FileSystem.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.Pipes.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Reflection.Metadata.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.AccessControl.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Claims.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Principal.Windows.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.ValueTuple.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Xml.XmlDocument.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Xml.XPath.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\vbc.exe
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\vbc.exe.config
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\vbc.rsp
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\VBCSCompiler.exe
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\roslyn\VBCSCompiler.exe.config
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\Antlr3.Runtime.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\AspNet.ScriptManager.bootstrap.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\AspNet.ScriptManager.jQuery.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.AspNet.FriendlyUrls.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.ScriptManager.MSAjax.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.ScriptManager.WebForms.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.Web.Infrastructure.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\Newtonsoft.Json.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\System.Web.Optimization.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\WebGrease.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\System.Web.Optimization.xml
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\Newtonsoft.Json.xml
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\Antlr3.Runtime.pdb
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.AspNet.FriendlyUrls.xml
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.csproj.CoreCompileInputs.cache
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.csproj.CopyComplete
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.dll
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.pdb
+D:\hoc_C#\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.csprojAssemblyReference.cache
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\DoAnCDIO3.dll.config
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\DoAnCDIO3.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\DoAnCDIO3.pdb
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csc.exe
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csc.exe.config
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csc.rsp
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csi.exe
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csi.exe.config
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\csi.rsp
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.AppContext.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Console.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.Compression.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.Pipes.AccessControl.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.IO.Pipes.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.AccessControl.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Claims.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Security.Principal.Windows.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.ValueTuple.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Xml.XPath.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\vbc.exe
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\vbc.exe.config
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\vbc.rsp
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\VBCSCompiler.exe
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\Antlr3.Runtime.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\AspNet.ScriptManager.bootstrap.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\AspNet.ScriptManager.jQuery.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\Newtonsoft.Json.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\System.Web.Optimization.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\WebGrease.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\System.Web.Optimization.xml
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\Newtonsoft.Json.xml
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\Antlr3.Runtime.pdb
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.dll
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.pdb
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.csprojAssemblyReference.cache
+C:\Users\ASUS\Downloads\DoAnCDIO3 (2)\DoAnCDIO3\DoAnCDIO3\obj\Debug\DoAnCDIO3.csproj.CopyComplete

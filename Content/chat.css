@@ -1,0 +1,109 @@
+﻿/* Bọc ngoài */
+#chat-bubble {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 300px;
+    font-family: Arial, sans-serif;
+    z-index: 9999;
+}
+
+/* Header */
+#chat-header {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    border-radius: 10px 10px 0 0;
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Badge thông báo */
+.notify-badge {
+    color: red;
+    font-size: 18px;
+    margin-left: 5px;
+}
+
+/* Hộp chat */
+#chat-box {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-top: none;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* Vùng tin nhắn */
+.chat-messages {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    background: #f9f9f9;
+}
+
+/* Tin nhắn user */
+.msg-user {
+    background: #007bff;
+    color: white;
+    padding: 8px 10px;
+    margin: 5px 0;
+    border-radius: 12px;
+    max-width: 70%;
+    align-self: flex-end;
+    word-wrap: break-word;
+}
+
+/* Tin nhắn admin */
+.msg-admin {
+    background: #e9ecef;
+    color: #333;
+    padding: 8px 10px;
+    margin: 5px 0;
+    border-radius: 12px;
+    max-width: 70%;
+    align-self: flex-start;
+    word-wrap: break-word;
+}
+
+/* Thời gian */
+.time {
+    font-size: 11px;
+    color: gray;
+    display: block;
+    margin-top: 3px;
+}
+
+/* Vùng nhập */
+#chat-input-area {
+    display: flex;
+    border-top: 1px solid #ddd;
+}
+
+.chat-input {
+    flex: 1;
+    border: none;
+    padding: 10px;
+    font-size: 14px;
+    outline: none;
+}
+
+.chat-btn {
+    background: #007bff;
+    border: none;
+    color: white;
+    padding: 0 15px;
+    cursor: pointer;
+    border-radius: 0 0 10px 0;
+    transition: background 0.2s;
+}
+
+    .chat-btn:hover {
+        background: #0056b3;
+    }

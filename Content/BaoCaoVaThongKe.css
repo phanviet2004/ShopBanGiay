@@ -1,0 +1,141 @@
+﻿/* ===== BaoCaoVaThongKe.css (cập nhật gọn gàng) ===== */
+
+/* Chung */
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    margin: 20px;
+}
+
+/* ===== STATS (ô thống kê) ===== */
+.stats {
+    display: flex;
+    align-items: stretch;
+    margin-bottom: 20px;
+}
+
+    .stats .stat-item {
+        margin-right: 20px;
+        flex: 1;
+    }
+
+        .stats .stat-item:last-child {
+            margin-right: 0;
+        }
+
+/* Card thống kê */
+.card {
+    flex: 1;
+    padding: 12px; /* nhỏ gọn */
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    font-size: 14px; /* font cơ bản nhỏ lại */
+    min-height: 110px; /* giảm chiều cao */
+}
+
+    /* Tiêu đề trong card */
+    .card h5,
+    .card h6 {
+        margin: 0 0 6px 0;
+        font-size: 13px; /* nhỏ hơn */
+        font-weight: 700;
+    }
+
+    /* Con số nổi bật */
+    .card .fs-4 {
+        font-size: 20px; /* giảm size số chính */
+        font-weight: bold;
+    }
+
+    /* Nhãn phụ (đơn vị, VND, VNĐ) */
+    .card small {
+        font-size: 11px;
+        color: #666;
+    }
+
+/* ===== CHARTS ===== */
+.charts {
+    display: flex;
+    align-items: stretch;
+    margin-bottom: 20px;
+}
+
+    .charts .chart-col {
+        margin-right: 20px;
+        flex: 1;
+    }
+
+        .charts .chart-col:last-child {
+            margin-right: 0;
+        }
+
+.chart-box {
+    background: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    text-align: center;
+    overflow-x: auto;
+}
+
+    .chart-box img,
+    .chart-box canvas {
+        max-width: 100%;
+    }
+
+/* ===== GRID/TABLE ===== */
+.grid, .table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+    .grid th, .grid td {
+        border: 1px solid #eee;
+        padding: 8px;
+        text-align: center;
+    }
+
+    .grid th {
+        background: #f7f7f7;
+    }
+
+/* ===== Biểu đồ căn giữa ===== */
+.chart-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== Filter card ===== */
+.filter-card {
+    min-height: 350px; /* numeric để tránh cảnh báo */
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .filter-card {
+        min-height: unset; /* không dùng auto */
+    }
+
+    .stats {
+        flex-direction: column;
+    }
+
+        .stats .stat-item {
+            margin-right: 0;
+            margin-bottom: 12px;
+        }
+
+    .charts {
+        flex-direction: column;
+    }
+
+        .charts .chart-col {
+            margin-right: 0;
+            margin-bottom: 12px;
+        }
+}

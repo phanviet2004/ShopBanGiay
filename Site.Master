@@ -1,0 +1,204 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="DoAnCDIO3.SiteMaster" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%: Page.Title %> - MiuLo Shop</title>
+
+    <asp:PlaceHolder runat="server">
+        <%: Scripts.Render("~/bundles/modernizr") %>
+    </asp:PlaceHolder>
+    
+    <webopt:BundleReference runat="server" Path="~/Content/css" />
+    <link href="~/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <style>
+        /* --- Định dạng chung cho icon --- */
+.nav-icon span.glyphicon,
+.navbar-form .btn-search span {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    line-height: 25px; /* căn giữa chữ/icon theo chiều dọc */
+    text-align: center;
+    font-size: 18px; /* size glyph bootstrap */
+    color: #808080; /* màu sáng */
+    border-radius: 4px; /* bo nhẹ */
+    background-color:#212529;
+    transition: all 0.2s ease-in-out;
+}
+
+    /* icon khi hover */
+    .nav-icon span.glyphicon:hover,
+    .navbar-form .btn-search span:hover {
+        
+        color: #fff; /* đổi màu vàng nhấn */
+    }
+
+/* nút tìm kiếm bỏ padding/nền mặc định */
+.navbar-form .btn-search {
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin-left: 4px;
+    margin-top:10px;
+}
+
+/* hộp search gọn gàng */
+.navbar-form .form-control {
+    height: 30px;
+    padding: 4px 6px;
+    border-radius: 4px;
+    margin-top:10px;
+}
+
+/* nếu muốn đồng bộ nền navbar tối */
+.navbar-inverse {
+    
+    border-color: #212529;
+}
+
+/* label tên người dùng trên thanh nav */
+.navbar-text {
+    color: #f8f9fa;
+    margin-right: 8px;
+}
+/* đồng bộ icon */
+.nav-icon span.glyphicon {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    font-size: 18px; /* giữ tỉ lệ glyph */
+    line-height: 25px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* vùng tìm kiếm */
+.navbar-form {
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+    .navbar-form .form-control {
+        height: 30px;
+        padding: 4px 6px;
+    }
+
+    .navbar-form .btn-search {
+        padding: 0;
+        background: transparent;
+        border: none;
+    }
+
+        .navbar-form .btn-search span {
+            width: 25px;
+            height: 25px;
+            line-height: 25px;
+            text-align: center;
+            font-size: 18px;
+        }
+    .search-panel {
+    display: flex;
+    align-items: center;
+    }
+    .body-content {
+    padding-top: calc(60px + 20px); /* header 60px + margin 20px */
+}
+
+    </style>
+</head>
+<body>
+<form runat="server">
+    <asp:ScriptManager runat="server">
+        <Scripts>
+            <asp:ScriptReference Name="MsAjaxBundle" />
+            <asp:ScriptReference Name="jquery" />
+            <asp:ScriptReference Name="bootstrap" />
+            <asp:ScriptReference Name="WebForms.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebForms.js" />
+            <asp:ScriptReference Name="WebUIValidation.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebUIValidation.js" />
+            <asp:ScriptReference Name="MenuStandards.js" Assembly="System.Web" Path="~/Scripts/WebForms/MenuStandards.js" />
+            <asp:ScriptReference Name="GridView.js" Assembly="System.Web" Path="~/Scripts/WebForms/GridView.js" />
+            <asp:ScriptReference Name="DetailsView.js" Assembly="System.Web" Path="~/Scripts/WebForms/DetailsView.js" />
+            <asp:ScriptReference Name="TreeView.js" Assembly="System.Web" Path="~/Scripts/WebForms/TreeView.js" />
+            <asp:ScriptReference Name="WebParts.js" Assembly="System.Web" Path="~/Scripts/WebForms/WebParts.js" />
+            <asp:ScriptReference Name="Focus.js" Assembly="System.Web" Path="~/Scripts/WebForms/Focus.js" />
+            <asp:ScriptReference Name="WebFormsBundle" />
+        </Scripts>
+    </asp:ScriptManager>
+
+    <div class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" runat="server" href="~/page/Default.aspx">MIULO</a>
+            </div>
+            <div class="navbar-collapse collapse">
+                <!-- menu trái -->
+                <ul class="nav navbar-nav">
+                    <li><a runat="server" href="~/page/Default.aspx">Trang chủ</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Danh Mục <b class="caret"></b></a>
+                        <ul class="dropdown-menu" id="danhmucList" runat="server"></ul>
+                    </li>
+                </ul>
+
+                <!-- search -->
+                <div class="navbar-form navbar-left" role="search">
+    <asp:Panel runat="server" DefaultButton="btnTimKiem" CssClass="search-panel">
+        <asp:TextBox ID="txtTimKiem" runat="server" CssClass="form-control"
+            placeholder="Tìm kiếm sản phẩm..." />
+        <asp:LinkButton ID="btnTimKiem" runat="server" CssClass="btn-search"
+            OnClick="btnTimKiem_Click">
+            <span class="glyphicon glyphicon-search"></span>
+        </asp:LinkButton>
+    </asp:Panel>
+</div>
+
+
+                <!-- menu phải -->
+                <ul class="nav navbar-nav navbar-right">
+                    <li class="nav-icon">
+                        <a runat="server" href="~/page/GioHang.aspx" title="Giỏ hàng">
+                            <span class="glyphicon glyphicon-shopping-cart"></span>
+                        </a>
+                    </li>
+                    <% if (Session["MaND"] == null) { %>
+                    <li class="nav-icon">
+                        <a runat="server" href="~/page/DangNhap.aspx" title="Đăng nhập">
+                            <span class="glyphicon glyphicon-user"></span>
+                        </a>
+                    </li>
+                    <li class="nav-icon">
+                        <a runat="server" href="~/page/DangKi.aspx" title="Đăng ký">
+                            <span class="glyphicon glyphicon-log-in"></span>
+                        </a>
+                    </li>
+                    <% } else { %>
+                    <li>
+                        <asp:Label ID="lblTenNguoiDung" runat="server" CssClass="navbar-text" />
+                    </li>
+                    <li class="nav-icon">
+                        <asp:LinkButton ID="btnDangXuat" runat="server" OnClick="btnDangXuat_Click" ToolTip="Đăng xuất" CssClass="btn-logout">
+                            <span class="glyphicon glyphicon-log-out"></span>
+                        </asp:LinkButton>
+                    </li>
+                    <% } %>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="container body-content">
+        <asp:ContentPlaceHolder ID="MainContent" runat="server"></asp:ContentPlaceHolder>
+        <hr />
+        <footer><p>&copy; <%: DateTime.Now.Year %> - MiuLo Shop</p></footer>
+    </div>
+</form>
+</body>
+</html>

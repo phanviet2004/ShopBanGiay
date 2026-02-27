@@ -1,0 +1,136 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="admin.master.cs" Inherits="DoAnCDIO3.admin" %>
+
+
+
+<!DOCTYPE html>
+<html lang="vi">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trang Quản Trị</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+    <style>
+        body {
+            padding-top: 60px;
+        }
+        .admin-header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: #343a40;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .admin-header .icon {
+            color: white;
+            margin-left: 20px;
+            font-size: 18px;
+        }
+
+        .sidebar {
+            height: 100vh;
+            background-color: #343a40;
+            color: white;
+            padding-top: 70px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 200px;
+        }
+
+        .sidebar a {
+            color: white;
+            display: block;
+            padding: 10px 20px;
+            text-decoration: none;
+        }
+
+        .sidebar a:hover {
+            background-color: #495057;
+        }
+
+        .main-container {
+            margin-left: 200px;
+            padding: 20px;
+        }
+
+        .user-dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .user-dropdown .dropdown-content {
+            display: none;
+            position: absolute;
+            right: 0;
+            background-color: white;
+            color: black;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            z-index: 1;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+
+        .user-dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        .user-dropdown .dropdown-content .user-name {
+            padding: 10px;
+            font-weight: bold;
+            display: block;
+        }
+
+        .user-dropdown .dropdown-content .logout {
+            display: block;
+            padding: 10px;
+            color: red;
+            text-align: left;
+            text-decoration: none;
+            border-top: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <!-- Header -->
+        <div class="admin-header">
+            <div>
+                <h5 class="mb-0">Quản Trị Hệ Thống</h5>
+            </div>
+            <div>
+                <a href="#" class="icon" title="Thông báo"><i class="fas fa-bell"></i></a>
+                <div class="user-dropdown">
+                    <a href="#" class="icon" title="Tài khoản"><i class="fas fa-user"></i></a>
+                    <div class="dropdown-content">
+                        <asp:Label ID="lblTenNguoiDung" runat="server" Text="Admin" CssClass="user-name" />
+                        <asp:LinkButton ID="btnDangXuat" runat="server" CssClass="logout" OnClick="btnDangXuat_Click">Đăng xuất</asp:LinkButton>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h5 class="text-center">MENU</h5>
+            <a href="QLSANPHAM.aspx">Sản phẩm</a>
+            <a href="QLDANHMUC.aspx">Danh mục</a>
+            <a href="QLDONHANG.aspx">Đơn hàng</a>
+            <a href="QLTAIKHOAN.aspx">Tài khoản</a>
+            <a href="QLBAOCAO.aspx">Báo cáo</a>
+        </div>
+
+        <!-- Main content -->
+        <div class="main-container">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+    </form>
+</body>
+</html>

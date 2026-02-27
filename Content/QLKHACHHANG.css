@@ -1,0 +1,24 @@
+﻿
+.sticky-header th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #f8f9fa; /* màu nền giống với table */
+    box-shadow: 0 2px 2px -1px rgba(0,0,0,0.1); /* đổ bóng nhẹ */
+}
+
+.table-container {
+    max-height: 500px;
+    overflow-y: auto;
+    overflow-x: auto;
+    border: 1px solid #ddd;
+}
+
+/* Header dính trên cùng khi cuộn bảng */
+.sticky-header th {
+    position: sticky;
+    top: 0;
+    background-color: #f8f9fa;
+    z-index: 2;
+    border-bottom: 2px solid #dee2e6;
+}

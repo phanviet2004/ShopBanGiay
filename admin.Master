@@ -1,0 +1,327 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="admin.master.cs" Inherits="DoAnCDIO3.admin" %>
+
+<!DOCTYPE html>
+<html lang="vi">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trang Quản Trị</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        /* Header */
+        .admin-header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1100;
+            background: linear-gradient(135deg, #343a40, #212529);
+            color: white;
+            padding: 12px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+        }
+
+        .admin-header h5 {
+            margin: 0;
+            font-weight: 600;
+        }
+
+        .admin-header .icon {
+            color: white;
+            margin-left: 18px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .admin-header .icon:hover {
+            color: #0dcaf0;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100vh;
+            width: 220px;
+            background-color: #212529;
+            color: #fff;
+            padding-top: 70px;
+            transition: all 0.3s ease;
+            box-shadow: 2px 0 6px rgba(0,0,0,0.2);
+        }
+
+        .sidebar h5 {
+            text-align: center;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .sidebar a {
+            color: #ddd;
+            display: block;
+            padding: 12px 20px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+            border-radius: 8px;
+            margin: 4px 10px;
+        }
+
+        .sidebar a:hover {
+            background-color: #0dcaf0;
+            color: #fff;
+        }
+
+        /* Main content */
+        .main-container {
+            margin-left: 220px;
+            padding: 30px;
+            padding-top: 70px;
+            min-height: 100vh;
+            background-color: #f8f9fa;
+        }
+
+        /* User Dropdown */
+        .user-dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .user-dropdown .dropdown-content {
+            display: none;
+            position: absolute;
+            right: 0;
+            background-color: white;
+            color: black;
+            min-width: 180px;
+            box-shadow: 0px 6px 16px rgba(0,0,0,0.2);
+            z-index: 1;
+            border-radius: 8px;
+            margin-top: 8px;
+            overflow: hidden;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .user-dropdown .dropdown-content .user-name {
+            padding: 12px;
+            font-weight: 600;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e9ecef;
+            display: block;
+        }
+
+        .user-dropdown .dropdown-content .logout {
+            display: block;
+            padding: 12px;
+            color: red;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .user-dropdown .dropdown-content .logout:hover {
+            background-color: #f8d7da;
+        }
+
+        /* Notification bell */
+        .notification-bell {
+            position: relative;
+            display: inline-block;
+        }
+
+        .notification-bell .badge {
+            position: absolute;
+            top: -5px;
+            right: -8px;
+            background: red;
+            color: white;
+            font-size: 12px;
+            padding: 2px 6px;
+            border-radius: 50%;
+            font-weight: bold;
+        }
+
+        .notification-dropdown {
+            display: none;
+            position: absolute;
+            right: 0;
+            top: 35px;
+            background: white;
+            min-width: 300px;
+            max-height: 350px;
+            overflow-y: auto;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+            border-radius: 8px;
+            z-index: 2000;
+        }
+
+        .notification-dropdown a {
+            display: block;
+            padding: 12px 16px;
+            color: black;
+            text-decoration: none;
+            border-bottom: 1px solid #eee;
+            transition: 0.3s;
+        }
+
+        .notification-dropdown a:hover {
+            background: #f8f9fa;
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .sidebar {
+    width: 250px;
+    background: #2c3e50;
+    padding: 15px;
+    color: white;
+    height: 100vh;
+}
+
+.sidebar a, .sidebar .dropdown-btn {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.sidebar a:hover, .sidebar .dropdown-btn:hover {
+    background: #34495e;
+}
+
+.dropdown-container {
+    display: none;
+    padding-left: 20px;
+}
+
+.dropdown-container a {
+    font-size: 14px;
+    color: #bdc3c7;
+}
+
+    </style>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const bell = document.getElementById("btnThongBao");
+            const dropdownThongBao = document.getElementById("dropdownThongBao");
+
+            const userBtn = document.querySelector(".user-dropdown .icon");
+            const userDropdown = document.querySelector(".user-dropdown .dropdown-content");
+
+            // Toggle thông báo
+            bell.addEventListener("click", function (e) {
+                e.preventDefault();
+                dropdownThongBao.style.display = dropdownThongBao.style.display === "block" ? "none" : "block";
+                userDropdown.style.display = "none";
+            });
+
+            // Toggle user menu
+            userBtn.addEventListener("click", function (e) {
+                e.preventDefault();
+                userDropdown.style.display = userDropdown.style.display === "block" ? "none" : "block";
+                dropdownThongBao.style.display = "none";
+            });
+
+            // Click ngoài đóng cả 2
+            document.addEventListener("click", function (e) {
+                if (!bell.contains(e.target) && !dropdownThongBao.contains(e.target) &&
+                    !userBtn.contains(e.target) && !userDropdown.contains(e.target)) {
+                    dropdownThongBao.style.display = "none";
+                    userDropdown.style.display = "none";
+                }
+            });
+            var dropdown = document.getElementsByClassName("dropdown-btn");
+        for (var i = 0; i < dropdown.length; i++) {
+            dropdown[i].addEventListener("click", function () {
+                this.classList.toggle("active");
+                var dropdownContent = this.nextElementSibling;
+                if (dropdownContent.style.display === "block") {
+                    dropdownContent.style.display = "none";
+                } else {
+                    dropdownContent.style.display = "block";
+                }
+            });
+        }
+        });
+
+    </script>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <!-- Header -->
+        <div class="admin-header">
+            <div>
+                <h5 class="mb-0"><i class="fas fa-cogs me-2"></i>Quản Trị Hệ Thống</h5>
+            </div>
+            <div>
+                <!-- Thông báo -->
+                <div class="notification-bell">
+                    <a href="#" class="icon" id="btnThongBao" title="Thông báo">
+                        <i class="fas fa-bell"></i>
+                        <span id="badgeThongBao" class="badge" runat="server" visible="false"></span>
+                    </a>
+                    <div id="dropdownThongBao" class="notification-dropdown" runat="server">
+                        <!-- Nội dung thông báo -->
+                    </div>
+                </div>
+
+                <!-- User menu -->
+                <div class="user-dropdown">
+                    <a href="#" class="icon" title="Tài khoản"><i class="fas fa-user-circle"></i></a>
+                    <div class="dropdown-content">
+                        <asp:Label ID="lblTenNguoiDung" runat="server" Text="Admin" CssClass="user-name" />
+                        <asp:LinkButton ID="btnDangXuat" runat="server" CssClass="logout" OnClick="btnDangXuat_Click">
+                            <i class="fas fa-sign-out-alt me-2"></i> Đăng xuất
+                        </asp:LinkButton>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+    <h5>MIULO SHOP</h5>
+    <a href="QLSANPHAM.aspx"><i class="fas fa-box-open me-2"></i>Sản phẩm</a>
+    <a href="QLDANHMUC.aspx"><i class="fas fa-list-alt me-2"></i>Danh mục</a>
+    <a href="QLDonHang.aspx"><i class="fas fa-shopping-basket me-2"></i>Đơn hàng</a>
+
+    <!-- Menu cha -->
+    <div class="dropdown-btn">
+        <i class="fas fa-users-cog me-2"></i>Quản lý
+        <i class="fas fa-caret-down" style="float:right;"></i>
+    </div>
+    <!-- Menu con -->
+    <div class="dropdown-container">
+        <a href="QLTAIKHOAN.aspx"><i class="fas fa-user-shield me-2"></i>Tài khoản</a>
+        <a href="QLNhanVien.aspx"><i class="fas fa-id-badge me-2"></i>Nhân viên</a>
+        <a href="QLKHACHHANG.aspx"><i class="fas fa-user-friends me-2"></i>Khách hàng</a>
+    </div>
+
+    <a href="BaoCaoVaThongKe.aspx"><i class="fas fa-chart-pie me-2"></i>Báo cáo</a>
+</div>
+
+
+        <!-- Main content -->
+        <div class="main-container">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+    </form>
+</body>
+</html>
